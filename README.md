@@ -36,9 +36,9 @@ That gives **17 sensors × 5 features = 85 features** per cycle. Much more manag
 
 Three classifiers, all from scikit-learn (plus XGBoost):
 
-- **Random Forest** — 200 trees, works well on tabular data without much tuning
-- **SVM (RBF kernel)** — good at finding non-linear boundaries, needs scaled features
-- **XGBoost** — gradient-boosted trees, strong on structured data
+- **Random Forest**: 200 trees, works well on tabular data without much tuning
+- **SVM (RBF kernel)**: good at finding non-linear boundaries, needs scaled features
+- **XGBoost**: gradient-boosted trees, strong on structured data
 
 All features were standardized with `StandardScaler` before training. Train/test split: 80/20, `random_state=56`.
 
