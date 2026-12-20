@@ -4,7 +4,7 @@ Predicting the condition of five hydraulic system components from sensor data, u
 
 ## What This Project Does
 
-A hydraulic test rig has 17 sensors recording pressure, temperature, flow, vibration, and other signals across 60 secondس operating cycles. Each cycle gets a condition label for five components: Cooler, Valve, Internal Pump, Hydraulic Accumulator, and a Stable Flag indicating overall system health.
+A hydraulic test rig has 17 sensors recording pressure, temperature, flow, vibration, and other signals across 60-second operating cycles. Each cycle gets a condition label for five components: Cooler, Valve, Internal Pump, Hydraulic Accumulator, and a Stable Flag indicating overall system health.
 
 The goal: take those raw sensor readings and predict what state each component is in. That's the core of condition-based maintenance: catch degradation before it causes downtime.
 
@@ -58,7 +58,7 @@ XGBoost needs class labels starting from 0, so `LabelEncoder` was used for targe
 
 A few things stand out:
 
-- Cooler was easy for all three. ُhe sensor signals separate the three classes cleanly.
+- Cooler was easy for all three. The sensor signals separate the three classes cleanly.
 - SVM struggled with Valve (61.45%). The confusion matrix shows it predicting almost everything as class 100 (the majority class at 51% of samples). The imbalanced distribution hit SVM hardest.
 - Random Forest and XGBoost performed within 1–2% of each other across the board. Both handle class imbalance better out of the box.
 
