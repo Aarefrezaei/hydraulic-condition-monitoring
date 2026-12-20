@@ -4,13 +4,13 @@ Predicting the condition of five hydraulic system components from sensor data, u
 
 ## What This Project Does
 
-A hydraulic test rig has 17 sensors recording pressure, temperature, flow, vibration, and other signals across 60-second operating cycles. Each cycle gets a condition label for five components: Cooler, Valve, Internal Pump, Hydraulic Accumulator, and a Stable Flag indicating overall system health.
+A hydraulic test rig has 17 sensors recording pressure, temperature, flow, vibration, and other signals across 60 secondس operating cycles. Each cycle gets a condition label for five components: Cooler, Valve, Internal Pump, Hydraulic Accumulator, and a Stable Flag indicating overall system health.
 
-The goal: take those raw sensor readings and predict what state each component is in. That's the core of condition-based maintenance — catch degradation before it causes downtime.
+The goal: take those raw sensor readings and predict what state each component is in. That's the core of condition-based maintenance: catch degradation before it causes downtime.
 
 ## Dataset
 
-**Source:** [UCI Machine Learning Repository — Condition Monitoring of Hydraulic Systems](https://archive.ics.uci.edu/dataset/447/condition+monitoring+of+hydraulic+systems)
+**Source:** [UCI Machine Learning Repository - Condition Monitoring of Hydraulic Systems](https://archive.ics.uci.edu/dataset/447/condition+monitoring+of+hydraulic+systems)
 
 - 2,205 operating cycles (rows)
 - 17 sensor channels: PS1–PS6 (pressure), FS1–FS2 (flow), TS1–TS4 (temperature), VS1 (vibration), CE (cooling efficiency), CP (cooling power), SE (efficiency factor), EPS1 (motor power)
@@ -58,7 +58,7 @@ XGBoost needs class labels starting from 0, so `LabelEncoder` was used for targe
 
 A few things stand out:
 
-- Cooler was easy for all three — the sensor signals separate the three classes cleanly.
+- Cooler was easy for all three. ُhe sensor signals separate the three classes cleanly.
 - SVM struggled with Valve (61.45%). The confusion matrix shows it predicting almost everything as class 100 (the majority class at 51% of samples). The imbalanced distribution hit SVM hardest.
 - Random Forest and XGBoost performed within 1–2% of each other across the board. Both handle class imbalance better out of the box.
 
@@ -98,7 +98,7 @@ Python 3, NumPy, Pandas, Matplotlib, Seaborn, scikit-learn, XGBoost, Jupyter Not
 
 ## Author
 
-Aref Rezaei — M.Sc. Chemical Engineering, Politecnico di Milano
+Aref Rezaei - M.Sc. Chemical Engineering, Politecnico di Milano
 
 ## License
 
